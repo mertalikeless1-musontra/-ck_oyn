@@ -1,0 +1,5 @@
+{
+  "name": "Character Code Breaker",
+  "description": "A fun logic game for kids to deduce character values from numeric combinations. Players can create their own characters using AI.",
+  "requestFramePermissions": []
+}
